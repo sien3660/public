@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Catalogue</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#ececec;overflow-x:hidden}
+.catalogue{position:relative;width:100%;max-width:1920px;margin:0 auto;overflow:visible;line-height:0}
+.base{display:block;width:100%;height:auto;max-width:100%;user-select:none;-webkit-user-drag:none}
+.hot{position:absolute;display:block;cursor:pointer;text-decoration:none;overflow:visible}
+.row{z-index:2}
+.product{z-index:3}
+.crop{position:absolute;inset:0;display:block;overflow:hidden;background:#fff;opacity:0;transform:translateY(0) scale(1);transform-origin:center;transition:opacity .12s ease,transform .20s ease,box-shadow .20s ease;will-change:transform;pointer-events:none}
+.crop img{position:absolute;height:auto;max-width:none;display:block;user-select:none;-webkit-user-drag:none}
+.row:hover{z-index:10}
+.row:hover .crop{opacity:1;transform:translateY(-3px) scale(1.018);box-shadow:0 14px 32px rgba(0,0,0,.18)}
+.product:hover{z-index:11}
+.product:hover .crop{opacity:1;transform:translateY(-5px) scale(1.055);box-shadow:0 12px 26px rgba(0,0,0,.24);border-radius:8px}
+</style>
+</head>
+<body>
+<div class="catalogue">
+<img class="base" src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="Product Catalogue">
+<a class="hot row" href="#" onclick="return false;" aria-label="Category row 1" style="left:12.357631%;top:12.548828%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-125.365854%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 1 product 1" style="left:29.897494%;top:15.478516%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-218.620690%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 1 product 2" style="left:44.362187%;top:15.478516%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-218.620690%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 1 product 3" style="left:58.769932%;top:15.478516%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-218.620690%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 1 product 4" style="left:73.177677%;top:15.478516%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-218.620690%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 2" style="left:12.357631%;top:24.316406%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-242.926829%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 2 product 1" style="left:29.897494%;top:27.246094%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-384.827586%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 2 product 2" style="left:44.362187%;top:27.246094%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-384.827586%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 2 product 3" style="left:58.769932%;top:27.246094%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-384.827586%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 2 product 4" style="left:73.177677%;top:27.246094%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-384.827586%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 3" style="left:12.357631%;top:36.035156%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-360.000000%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 3 product 1" style="left:29.897494%;top:38.964844%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-550.344828%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 3 product 2" style="left:44.362187%;top:38.964844%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-550.344828%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 3 product 3" style="left:58.769932%;top:38.964844%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-550.344828%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 3 product 4" style="left:73.177677%;top:38.964844%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-550.344828%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 4" style="left:12.357631%;top:47.753906%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-477.073171%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 4 product 1" style="left:29.897494%;top:50.683594%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-715.862069%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 4 product 2" style="left:44.362187%;top:50.683594%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-715.862069%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 4 product 3" style="left:58.769932%;top:50.683594%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-715.862069%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 4 product 4" style="left:73.177677%;top:50.683594%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-715.862069%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 5" style="left:12.357631%;top:59.521484%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-594.634146%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 5 product 1" style="left:29.897494%;top:62.451172%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-882.068966%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 5 product 2" style="left:44.362187%;top:62.451172%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-882.068966%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 5 product 3" style="left:58.769932%;top:62.451172%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-882.068966%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 5 product 4" style="left:73.177677%;top:62.451172%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-882.068966%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 6" style="left:12.357631%;top:71.240234%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-711.707317%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 6 product 1" style="left:29.897494%;top:74.169922%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-1047.586207%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 6 product 2" style="left:44.362187%;top:74.169922%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-1047.586207%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 6 product 3" style="left:58.769932%;top:74.169922%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-1047.586207%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 6 product 4" style="left:73.177677%;top:74.169922%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-1047.586207%"></span>
+</a><a class="hot row" href="#" onclick="return false;" aria-label="Category row 7" style="left:12.357631%;top:83.007812%;width:75.569476%;height:10.009766%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:132.328561%;left:-16.352675%;top:-829.268293%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 7 product 1" style="left:29.897494%;top:85.937500%;width:14.407745%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:694.071146%;left:-207.509881%;top:-1213.793103%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 7 product 2" style="left:44.362187%;top:85.937500%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-309.126984%;top:-1213.793103%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 7 product 3" style="left:58.769932%;top:85.937500%;width:14.350797%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:696.825397%;left:-409.523810%;top:-1213.793103%"></span>
+</a><a class="hot product" href="#" onclick="return false;" aria-label="Row 7 product 4" style="left:73.177677%;top:85.937500%;width:14.066059%;height:7.080078%;">
+<span class="crop"><img src="https://sc04.alicdn.com/kf/Hef1c1c2ae5c84464a6ebd064435640df7/285925234/Hef1c1c2ae5c84464a6ebd064435640df7.jpg" alt="" style="width:710.931174%;left:-520.242915%;top:-1213.793103%"></span>
+</a>
+</div>
+</body>
+</html>
